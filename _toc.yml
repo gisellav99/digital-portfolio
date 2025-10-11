@@ -10,6 +10,6 @@ parts:
   - file: cv
 - caption: Example of Analysis
   chapters:
-  - file: analysis_example
+  - file: scr/analysis_example
   - file: citations
 

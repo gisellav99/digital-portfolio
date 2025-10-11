@@ -3,7 +3,7 @@
 
 title: Digital Portfolio
 author: Alex Do
-logo: profile-picture.png
+logo: img/profile-picture.png
 
 # Force re-execution of notebooks on each build.
 # See https://jupyterbook.org/content/execute.html
@@ -17,7 +17,7 @@ latex:
 
 # Add a bibtex file so that we can create citations
 bibtex_bibfiles:
-  - references.bib
+  - bib/references.bib
 
 # Enable necessary Sphinx extensions
 sphinx:

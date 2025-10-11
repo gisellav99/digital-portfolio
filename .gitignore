@@ -1,1 +1,8 @@
-_build
+# Ignore _build folder
+_build/
+
+# Ignore .ipynb_checkpoints folder
+.ipynb_checkpoints/
+
+# Ignore Mac files
+.DS_Store
